@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hair by Jessica</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff9f9;
+    }
+    header {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 1em;
+    }
+    nav a {
+      margin: 0 10px;
+      color: white;
+      text-decoration: none;
+    }
+    section {
+      padding: 2em;
+    }
+    h2 {
+      color: #b76e79;
+    }
+    .category {
+      margin-bottom: 2em;
+    }
+    .style-group {
+      margin-left: 1em;
+    }
+    .form-section input, .form-section select, .form-section textarea, .form-section button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+    }
+    footer {
+      text-align: center;
+      background: #111;
+      color: white;
+      padding: 1em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hair by Jessica</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#book">Book Now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="services">
+    <h2>Services</h2>
+
+    <div class="category">
+      <h3>Braids</h3>
+      <div class="style-group">
+        <strong>Knotless Regular / Boho</strong>
+        <ul>
+          <li>Size: XS, Small, Medium, Large, XL</li>
+          <li>Length: Bob/Shoulder, Mid Back, Butt Length, Thigh Length</li>
+        </ul>
+        <p><em>Add-On: Fulani</em></p>
+      </div>
+    </div>
+
+    <div class="category">
+      <h3>Locs</h3>
+      <ul>
+        <li>Retwist</li>
+        <li>Retwist + Style</li>
+      </ul>
+    </div>
+
+    <div class="category">
+      <h3>Twists</h3>
+      <div class="style-group">
+        <strong>Passion, Senegalese, Marley, Spring Twists</strong>
+        <ul>
+          <li>Size: XS, Small, Medium, Large, XL</li>
+          <li>Length: Bob/Shoulder, Mid Back, Butt Length, Thigh Length</li>
+        </ul>
+        <p><em>Add-On: Fulani</em></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <h2>Book an Appointment</h2>
+    <form class="form-section">
+      <label for="category">Category</label>
+      <select id="category" required>
+        <option value="">Select</option>
+        <option value="Braids">Braids</option>
+        <option value="Locs">Locs</option>
+        <option value="Twists">Twists</option>
+      </select>
+
+      <label for="style">Style</label>
+      <input type="text" id="style" placeholder="e.g. Knotless Boho" required />
+
+      <label for="size">Size (if applicable)</label>
+      <input type="text" id="size" placeholder="e.g. Medium" />
+
+      <label for="length">Length (if applicable)</label>
+      <input type="text" id="length" placeholder="e.g. Butt Length" />
+
+      <label for="addons">Add-Ons</label>
+      <input type="text" id="addons" placeholder="e.g. Fulani" />
+
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date" required />
+
+      <label for="time">Preferred Time</label>
+      <input type="time" id="time" required />
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required />
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" />
+
+      <button type="submit">Submit & Pay</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Have a question or want to confirm availability? Reach out to me below.</p>
+    <form class="form-section">
+      <label for="contact-name">Name</label>
+      <input type="text" id="contact-name" required />
+
+      <label for="contact-email">Email</label>
+      <input type="email" id="contact-email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Hair by Jessica. All rights reserved.</p>
+  </footer>
+</body>
+</html>
